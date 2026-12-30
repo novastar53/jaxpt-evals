@@ -1,0 +1,19 @@
+{
+  "dtype": "bfloat16",
+  "vocab_size": 50304,
+  "n_layer": 30,
+  "block_size": 2048,
+  "n_head": 12,
+  "n_kv_head": 4,
+  "n_embed": 672,
+  "n_mlp_hidden": 2048,
+  "moe_bias": true,
+  "mlp_bias": false,
+  "attention_bias": false,
+  "load_balance_loss_coeff": 0.01,
+  "z_loss_coeff": 0.0005,
+  "load_factor": 1.25,
+  "ln_epsilon": 0.00001,
+  "use_qk_norm": true,
+  "sdpa_implementation": "xla"
+}
